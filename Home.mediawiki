@@ -2,4 +2,4 @@ Welcome to the ElvUI Microbar Enhancement!
 
 This is a plugin for [https://www.tukui.org/download.php?ui=elvui ElvUI] and will not work without the main addon installed.
 
-If you are having issues with running the addon, you can run through troubleshooting steps. Doing that will either help you to narrow down the source of the problem yourself or give you the info needed to provide a solid bug report in the [https://github.com/DarthPredator/ElvUI-Microbar-Enhancement/issues ticket tracker]
+If you are having issues with running the addon, you can run through [[troubleshooting steps]]. Doing that will either help you to narrow down the source of the problem yourself or give you the info needed to provide a solid bug report in the [https://github.com/DarthPredator/ElvUI-Microbar-Enhancement/issues ticket tracker]
