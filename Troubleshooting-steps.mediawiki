@@ -11,6 +11,6 @@ Yes, that means disabling '''ALL''' other addons even if those were working just
 In case of plugins it also helps to check if the core ElvUI is working fine itself. Some errors might actually originate from there and not from the plugin.
 
 === 3. Check for LUA errors ===
-Those pretty much tells us exactly where everything went downhill. You can either get those by having a special addon installed like [https://www.curseforge.com/wow/addons/bug-grabber BugGrabber] or running a script "/run SetCVar('scriptErrors', 1)" in chat since Blizzard decided to remove the option to show/hide those from the settings menu.
+Those pretty much tell us exactly where everything went downhill. You can either get those by having a special addon installed like [https://www.curseforge.com/wow/addons/bug-grabber BugGrabber] or running a script "/run SetCVar('scriptErrors', 1)" in chat since Blizzard decided to remove the option to show/hide those from the settings menu.
 
 Please not that you always need the first error, either the one with ID 1 or on the first page depending on what method you use to get those. All further errors are most likely the result of the first one and are irrelevant.
